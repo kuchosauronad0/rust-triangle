@@ -1,4 +1,4 @@
-FROM rust:1.96.0@sha256:fb328f0f58becb23ba1719940a2c94ece8b0b48afa837d05b79ef64bc1e18f6e as builder
+FROM rust:1.100.1@sha256:81a87d0b3d296888fc77f27fa8cd09a17b211a77f029254cbd6e67d148ec4539 as builder
 
 
 ENV TARGET=x86_64-unknown-linux-musl
